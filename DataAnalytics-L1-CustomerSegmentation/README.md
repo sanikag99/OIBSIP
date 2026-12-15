@@ -27,3 +27,6 @@ To segment customers based on their purchasing behaviour using clustering techni
 
 ## Conclusion
 This project focuses on identifying customer segments to support targeted marketing strategies and better business decisions.
+
+## LinkedIn Post
+[View my LinkedIn Project Post](https://lnkd.in/p/d9GhxzA9)
