@@ -25,3 +25,7 @@ To perform Exploratory Data Analysis on retail sales data and identify sales tre
 
 ## Conclusion
 This project focuses on understanding retail sales patterns and extracting meaningful business insights through data analysis.
+
+## LinkedIn Post
+
+[View my LinkedIn Project Post](https://lnkd.in/p/drDdibhm)
