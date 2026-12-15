@@ -25,3 +25,6 @@ To clean and transform a messy dataset into a structured, consistent, and analys
 
 ## Conclusion
 This project demonstrates data cleaning techniques to improve data quality, consistency, and reliability for further analysis.
+
+## LinkedIn Post
+[View my LinkedIn Project Post](https://lnkd.in/p/dPq5repM)
