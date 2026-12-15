@@ -29,3 +29,6 @@ To build a machine learning model that predicts house prices based on property f
 
 ## Conclusion
 This project demonstrates how Linear Regression can be used to predict house prices and evaluate the relationship between property features and predicted prices.
+
+## LinkedIn Post
+[View my LinkedIn Project Post](https://lnkd.in/p/dmNYyWag)
